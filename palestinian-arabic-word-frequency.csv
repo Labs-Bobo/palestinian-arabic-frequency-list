@@ -1,0 +1,1029 @@
+rank,word,arabic,meaning,part_of_speech,sentences
+1,u-,وْ,and,,148
+2,min,مِن,from; out of,,141
+3,kteer,كْتِير,very; much; many,,115
+4,bass,بَسّ,only; but,,110
+5,beet,بِيت,house,,106
+6,kull,كُلّ,every; each; all,,94
+7,jaar,جار,neighbor,,81
+8,fi,فِي,in; inside; at,,79
+8,walad,وَلَد,boy; child,,79
+10,fee,فِي,there is; there are,,77
+11,kbeer,كْبِير,big; adult; old,adj,74
+12,mish,مِش,not,,73
+13,7ilu,حِلُو,nice; pretty; beautiful,adj,68
+14,ana,أَنَا,I,pronoun,65
+15,b-,بـ,with (by means of); by; in,,63
+15,kaan,كان,he was,,63
+17,biddi,بِدِّي,I want,particle,62
+18,mudeer,مُدِير,manager; boss,,58
+19,shughol,شُغُل,work; job,,56
+20,halla2,هَلَّق,now,,55
+21,3ala,عَلَى,on; onto; about,prep,50
+21,haada,هادا,this (m); that (m); this one (m),pronoun,50
+23,Saar,صَار,to happen; to become,verb,48
+24,hal-,هَالـ,this/these (+ noun); that/those (+ noun); this/these (attached to a noun),pronoun,46
+25,hown,هَوْن,here,,41
+26,akhad,أَخَد,he took; received; got,,40
+26,ishi,إِشِي,thing; something,,40
+28,3ind,عِنْد,at; at the place of,,39
+29,sayyaara,سَيَّارَة,car; automobile,,38
+29,yowm,يَوْم,day,noun,38
+31,mnee7,مْنِيح,good,adj,37
+32,bukra,بُكْرَا,tomorrow,,36
+33,3indi,عِنْدِي,I have; at my place,,35
+33,ma3,مَع,with; together with,,35
+35,a7san,أَحْسَن,better,adj,34
+35,laazem,لازِم,must,,34
+37,ilyowm,اليَوْم,today,adv,32
+37,ya,يَا,hey (before a name),,32
+39,embaare7,إِمْبارِح,yesterday,,31
+40,ba3d,بَعْد,after,,30
+40,kamaan,كَمان,also; too; as well,,30
+40,2abel,قَبِل,before,,30
+43,inn,إِنّ,that (conjunction),,29
+43,lamma,لَمَّا,when,particle,29
+43,maSaari,مَصارِي,money,,29
+46,7aka,حَكَى,to talk; to say,verb,28
+47,bint,بِنْت,daughter; girl,,27
+47,jdeed,جْدِيد,new,adj,27
+47,kalb,كَلْب,dog,,27
+50,barra,بَرَّا,outside; outdoors,,26
+50,doktowr,دُكْتُور,doctor,,26
+52,shwayy,شْوَيّ,a little; a bit,,25
+53,2ahwe,قَهْوِة,coffee; café; coffee house,,24
+54,3an,عَن,about; from; off,prep,23
+55,dukkaan,دُكّان,shop,,22
+55,jamb,جَمْب,next to; beside,,22
+55,mayy,مَيّ,water,,22
+55,naas,نَاس,people,noun,22
+55,rije3,رِجِع,to return; to go back; come back,verb,22
+55,shoo,شُو,what?,,22
+55,tamaam,تَمَام,perfect; fine; OK,adj,22
+62,7aal,حَال,situation; state,,21
+62,mabsooT,مَبْسُوط,pleased; feeling well,adj,21
+62,madrase,مَدْرَسِة,school,,21
+62,Saa7eb,صَاحِب,friend; owner,,21
+66,3eele,عِيلِة,family; families,,20
+66,aa,آه,yes (casual),,20
+66,haay,هاي,this (f); that (f),pronoun,20
+66,inte,إِنْتَ,you (m),pronoun,20
+66,kwayyes,كْوَيِّس,fine; OK; good,adj,20
+66,maZbooT,مَظْبُوط,right; true,adj,20
+66,Sa3eb,صَعِب,hard; difficult,adj,20
+66,sime3,سِمِع,to hear,verb,20
+66,ween,وِين,where?,,20
+75,aja,أَجَا,to come,verb,19
+75,ktaab,كْتاب,book,,19
+75,la2,لَأْ,no,,19
+75,taani,تَانِي,another; second; again,adj,19
+79,7ada,حَدَا,anyone; anybody,,18
+79,i-zoor,يْزُور,that he visit,,18
+79,muftaa7,مُفْتاح,key,,18
+79,saa3a,سَاعَة,hour; clock; watch,noun,18
+79,Taree2,طَرِيق,way; path,,18
+79,waa7ad,وَاحَد,one,num,18
+85,akhooy,أَخُويْ,my brother,,17
+85,baab,بَاب,door,,17
+85,illi,اللِّي,that; which; who,pronoun,17
+85,sane,سَنِة,year,noun,17
+85,sur3a,سُرْعَة,speed,,17
+85,zalame,زَلَمِة,man; guy,,17
+91,3ashaan,عَشَان,for; because of; in order to,,16
+91,awwal,أَوَّل,first; beginning,,16
+91,daayman,دَايْمًا,always,,16
+91,raa7,رَاح,to go,verb,16
+95,3amm,عَمّ,paternal uncle,,15
+95,3iref,عِرِف,to know,verb,15
+95,akel,أَكِل,food,,15
+95,bard,بَرْد,cold,noun,15
+95,bustaan,بُسْتَان,garden; orchard,,15
+95,huwwe,هُوِّه,he; it (m),pronoun,15
+95,i7na,إِحْنا,we,pronoun,15
+95,iza,إِذا,if,particle,15
+95,ta3aal,تَعَال,come!,,15
+104,3ilbe,عِلْبِة,box; tin; can,,14
+104,juwwa,جُوّا,inside; indoors,,14
+104,keef,كِيف,how?,,14
+104,shaaf,شَاف,to see,verb,14
+104,soo2,سُوق,market,,14
+109,3imel,عِمِل,to do,verb,13
+109,7aades,حَادِس,accident; event; incident,,13
+109,a7la,أَحْلَى,nicer; prettier,adj,13
+109,a7mar,أَحْمَر,red,adj,13
+109,boolis,بُولِس,police; policeman; police officer,,13
+109,Deef,ضِيف,guest,,13
+109,fihem,فِهِم,to understand,verb,13
+109,il-2uds,الْقُدْس,Jerusalem,,13
+109,imm,إِمّ,mother,,13
+109,naam,نَام,to sleep; to go to bed,verb,13
+109,shukran,شُكْرًا,thank you; thanks,particle,13
+109,Tayyeb,طَيِّب,ok; fine; good,adj,13
+109,wa2t,وَقْت,time,,13
+109,zayy,زَيّ,like,prep,13
+123,akeed,أَكِيد,sure; certainly; of course,adv,12
+123,balad,بَلَد,town; country,noun,12
+123,heek,هِيك,so; like this; this way,adv,12
+123,hunaak,هُناك,there,,12
+123,khalla,خَلّى,"to leave; to let, allow",verb,12
+123,kilme,كِلْمِة,word,,12
+123,kursi,كُرْسِي,chair,,12
+123,rukhSa,رُخْصَة,license; permit,,12
+123,shahr,شَهْر,month,noun,12
+123,ti3eb,تِعِب,to get tired,verb,12
+123,Towshe,طَوْشِة,fight; brawl,,12
+123,usboo3,أُسْبُوع,week (formal),,12
+123,zgheer,زْغِير,small; young,adj,12
+123,zi3el,زِعِل,to be angry; to be upset; to be sorry,verb,12
+137,fallaa7,فَلّاح,farmer; fellah,,11
+137,la7me,لَحْمِة,meat,,11
+137,lissa,لِسَّا,still; yet,adv,11
+137,mareeD,مَرِيض,ill (m); sick (m); patient (m),adj,11
+137,maTbakh,مَطْبَخ,kitchen,,11
+137,mawDoo3,مَوْضُوع,subject; topic,,11
+137,meen,مِين,who?,,11
+137,shi,شِي,some; something; thing (in set phrases),,11
+137,taba3,تَبَع,of; belonging to,,11
+137,Taweel,طَوِيل,long; tall,adj,11
+137,ukht,أُخْت,sister,,11
+137,willa,وِلَّا,or (in questions),,11
+149,3iyaade,عِيَادِة,clinic,,10
+149,aakher,آخِر,last; end,,10
+149,abooy,أَبُويْ,my father,,10
+149,arD,أَرْض,land; plot; field,,10
+149,aywa,أَيْوَا,yes; yeah,particle,10
+149,ayya,أَيّ,which? (+ noun); which? (used before a noun),,10
+149,azra2,أَزْرَق,blue,adj,10
+149,balaash,بَلَاش,don't! (+ verb); don't (used in negative commands); for free,,10
+149,busukleet,بُسُكْلِيت,bicycle,,10
+149,in-naaSre,النَّاصْرَة,Nazareth,,10
+149,khabar,خَبَر,piece of news; news item,,10
+149,lown,لَوْن,color; shade,,10
+149,ma-7ada,ما حَدا,nobody; no one; not anybody,,10
+149,mar7aba,مَرْحَبا,hello; hi,particle,10
+149,mukhtaar,مُخْتار,village headman; mukhtar,,10
+149,shaaTer,شَاطِر,clever (m); smart (m); bright (m),adj,10
+149,shoofeer,شُوفِير,driver,,10
+149,Subo7,صُبُح,morning,noun,10
+149,ta3baan,تَعْبَان,tired; tired out,adj,10
+149,Tile3,طِلِع,to go up; to go out,verb,10
+169,7aakoora,حَاكُورَة,vegetable plot; garden plot,,9
+169,7arb,حَرْب,war,,9
+169,7aTT,حَطّ,to put; place,verb,9
+169,ahlan,أَهْلًا,hi,particle,9
+169,aswad,أَسْوَد,black,adj,9
+169,badri,بَدْرِي,early,adv,9
+169,barnaamaj,بَرْنَامَج,program; programs,,9
+169,dafa3,دَفَع,he paid; pushed,,9
+169,daftar,دَفْتَر,notebook; exercise book,,9
+169,eemta,إِيمْتا,when?,,9
+169,ghileT,غِلِط,to be wrong,verb,9
+169,imti7aan,امْتِحان,examination; examinations,noun,9
+169,jaam3a,جامْعَة,university,,9
+169,m3allem,مْعَلِّم,teacher (m),,9
+169,marra,مَرَّة,time (occurrence); once,noun,9
+169,mubaarah,مُبارَة,competition,,9
+169,2abel-ma,قَبِلما,before + verb,,9
+169,2areeb,قَرِيب,near,adj,9
+169,2iri,قِرِي,to read,verb,9
+169,salaame,سَلَامِة,well-being; peace,,9
+169,shubbaak,شُبَّاك,window,,9
+169,tarak,تَرَك,he left; abandoned,,9
+169,yalla,يَالَّا,come on; let's go,particle,9
+192,3ashara,عَشَرَة,ten,num,8
+192,3aTa,عَطَا,to give,verb,8
+192,3indak,عِنْدَك,you have; at your place,,8
+192,7aara,حَارَة,neighborhood; quarter,,8
+192,ba3deen,بَعْدِين,afterwards; later,,8
+192,ba3eD,بَعِض,each other; some,pron,8
+192,baladiyye,بَلَدِيِّة,municipality; town hall,,8
+192,baTTal,بَطَّل,to stop; to quit; to stop (doing something); to quit,verb,8
+192,dafash,دَفَش,to push,verb,8
+192,dars,دَرْس,lesson; class,noun,8
+192,ibn-,ابِن,son,,8
+192,il-7amdilla,الْحَمْدِلله,thank God; praise God,phrase,8
+192,il-jum3a,الْجُمْعَة,Friday,noun,8
+192,jaab,جاب,to bring,verb,8
+192,jawaab,جَواب,answer; reply,,8
+192,khallaS,خَلَّص,to finish,verb,8
+192,kharbaan,خَرْبان,out of order; no good,adj,8
+192,khalaS,خَلَص,to finish; to end (intr.),verb,8
+192,khuDra,خُضْرَة,vegetables,noun,8
+192,law-sama7t,لَو سَمَحْت,excuse me; if you would; please (requesting),phrase,8
+192,lu3be,لُعْبِة,game; doll,,8
+192,maw2af,مَوْقَف,bus stop,,8
+192,min-faDlak,مِن فَضْلَك,please,phrase,8
+192,munaasabe,مُناسَبِة,opportunity; occasion,,8
+192,2aal,قَال,he said,verb,8
+192,qarye,قَرْيِة,village,,8
+192,rawwa7,رَوَّح,to go home,verb,8
+192,safar,سَفَر,journey,,8
+192,sakkar,سَكَّر,to close,verb,8
+192,sandoo2,سَنْدُوق,crate; box; cash register,,8
+192,sha22a,شَقَّة,apartment; flat,,8
+192,tfaDDal,تْفَضَّل,go ahead; here you are; please (offering),phrase,8
+192,zamaan,زَمَان,a long time; long ago,adv,8
+225,3asha,عَشَا,dinner; supper,,7
+225,3urs,عُرْس,wedding,noun,7
+225,7saab,حْسَاب,arithmetic; calculation; bill,,7
+225,abyaD,أَبْيَض,white,adj,7
+225,akhu,أَخُو,brother-of,,7
+225,arkhaS,أَرْخَص,cheaper,adj,7
+225,bakkeer,بَكِّير,early,,7
+225,ballash,بَلَّش,to begin,verb,7
+225,Duhor,ضُهُر,noon,,7
+225,hadiyye,هَدِيَّة,gift; present,,7
+225,il-7a22,الْحَقّ,rightness; the truth,,7
+225,jareede,جَرِيدَة,newspaper,,7
+225,khetyaar,خِتْيار,old man; old,,7
+225,leesh,لِيش,why?,particle,7
+225,makhzan,مَخْزَن,storeroom,,7
+225,malaff,مَلَفّ,file (for documents),,7
+225,mashghool,مَشْغُول,busy,adj,7
+225,musalsal,مُسَلْسَل,series (TV),,7
+225,nafs,نَفْس,self; same,noun,7
+225,nateeje,نَتِيجِة,result; consequence,,7
+225,2a3ad,قَعَد,to sit down,verb,7
+225,2adeem,قَدِيم,old (of things); ancient,adj,7
+225,rabaT,رَبَط,to tie (up); attach,verb,7
+225,rikeb,رِكِب,to ride; travel; to get into (a vehicle),verb,7
+225,Sa7ee7,صَحِيح,true; right; correct,adj,7
+225,saaken,سَاكِن,lives (m); living (in a place),,7
+225,sa2al,سَأَل,he asked (a question); he asked,,7
+225,Sawwar,صَوَّر,to photograph,verb,7
+225,Se77a,صِحَّة,health,,7
+225,shanTa,شَنْطَة,suitcase; bag,,7
+225,Talab,طَلَب,to ask for; to request,verb,7
+225,wiSel,وِصِل,to arrive,verb,7
+225,zoor,زُور,visit!,,7
+258,7aree2a,حَرِيقَة,fire; blaze,,6
+258,a3Ta,أَعْطَى,to give,verb,6
+258,aale,آلِة,machine; apparatus,,6
+258,akbar,أَكْبَر,bigger,adj,6
+258,baa3,بَاع,to sell,verb,6
+258,bunni,بُنِّي,brown,adj,6
+258,dawa,دَوا,medicine,,6
+258,Di7ek,ضِحِك,to laugh,verb,6
+258,fara7,فَرَح,joy; wedding,noun,6
+258,ghaTa,غَطا,lid; cover,,6
+258,harab,هَرَب,to run away; escape,verb,6
+258,hawiyye,هَوِيَّة,identity; identity card,,6
+258,i-koon,يْكُون,that he be,,6
+258,iDraab,إِضْراب,strike; walkout,noun,6
+258,inta2al,انْتَقَل,to move; transfer; relocate,verb,6
+258,inti,إِنْتِ,you (f),pronoun,6
+258,isim,اسِم,name,noun,6
+258,kalaam,كَلام,words; talk,,6
+258,kam,كَم,how many?; how much?; a few,particle,6
+258,koon,كُون,be!,,6
+258,leel,لِيل,night,noun,6
+258,li3eb,لِعِب,to play,verb,6
+258,li2anno,لِأَنّه,because,,6
+258,lugha,لُغَة,language,,6
+258,mabrook,مَبْرُوك,congratulations,phrase,6
+258,maghreb,مَغْرِب,dusk; early evening,,6
+258,mareeDa,مَرِيضَة,ill (f); sick (f); patient (f),adj,6
+258,naja7,نَجَح,to pass; to succeed,verb,6
+258,2addeesh,قَدِّيش,how much?; how many?,particle,6
+258,2awi,قَوِي,strong,adj,6
+258,salle,سَلِّة,basket,,6
+258,shaare3,شَارِع,street; road,noun,6
+258,shireb,شِرِب,to drink,verb,6
+258,shirke,شِرْكِة,firm; company,,6
+258,shita,شِتَا,winter; rain,,6
+258,shu3oor,شُعُور,emotions; feeling(s),,6
+258,tilmeez,تِلْمِيز,pupil,,6
+258,tis3a,تِسْعَة,nine,num,6
+258,wisekh,وِسِخ,dirty,adj,6
+258,yimken,يِمْكِن,maybe; perhaps,,6
+258,zeetoon,زِيتُون,olives,noun,6
+258,zowba3a,زَوْبَعَة,storm,,6
+300,3aamil,عَامِل,worker; labourer,noun,5
+300,3aawan,عَاوَن,to help; assist,verb,5
+300,3azam,عَزَم,to invite,verb,5
+300,afta7,أَفْتَح,that I open,,5
+300,akheer,أَخِير,last,adj,5
+300,as2al,أَسْأَل,that I ask,,5
+300,at2al,أَتْقَل,heavier,adj,5
+300,azra3,أَزْرَع,that I sow,,5
+300,Dall,ضَلّ,to remain; to continue,verb,5
+300,eesh,إِيش,what?,,5
+300,etSaala7,اتْصالَح,to make up (with someone); to make peace with one another; make up,verb,5
+300,fa-,فَـ,then; so; hence,,5
+300,faaz,فاز,to win,verb,5
+300,fata7,فَتَح,he opened,,5
+300,ghaali,غالِي,expensive,adj,5
+300,gharaame,غَرامَة,fine (penalty),noun,5
+300,ghaseel,غَسِيل,washing; laundry,,5
+300,ghurfe,غُرْفِة,room,,5
+300,hadowl,هَدول,these; those,pronoun,5
+300,il-3aalam,الْعالَم,the world,,5
+300,jabal,جَبَل,mountain,noun,5
+300,jamee3,جَمِيع,all,,5
+300,kaamel,كامِل,complete; perfect,adj,5
+300,kaan fee,كان فِي,there was; there were,,5
+300,khaTT,خَطّ,line,,5
+300,kheer,خِير,goodness; good things,noun,5
+300,kunt,كُنْت,I was,,5
+300,ma3-salaame,مَع السَّلامِة,goodbye; bye,phrase,5
+300,ma3mal,مَعْمَل,factory; workshop,,5
+300,ma7aTTa,مَحَطَّة,station,noun,5
+300,maSer,مَصِر,Egypt,,5
+300,masra7iyye,مَسْرَحِيِّة,play,noun,5
+300,maw3ad,مَوْعَد,appointment; date; deadline,noun,5
+300,muTreb,مُطْرِب,singer,,5
+300,nizel,نِزِل,to go down,verb,5
+300,2ider,قِدِر,to be able,verb,5
+300,2ool,قُول,tell!,,5
+300,riwaaye,رِوايِة,story; novel,,5
+300,salaam,سَلَام,peace,,5
+300,si3er,سِعِر,price,noun,5
+300,Sowt,صَوْت,voice; sound,,5
+300,taajer,تَاجِر,trader; dealer; merchant,,5
+300,Taawle,طَاوْلِة,table,noun,5
+300,Taaza,طَازَة,fresh,adj,5
+300,Tabeeb,طَبِيب,doctor; physician,,5
+300,taSweer,تَصْوِير,photography,,5
+300,tghadda,تْغَدَّى,to have lunch,verb,5
+300,Tool,طُول,throughout; the whole (of); straight (3ala Tool),prep,5
+300,ughniye,أُغْنِيِة,song,,5
+300,ustaaz,أُسْتَاز,teacher; sir; Mr.,noun,5
+300,wala-yhimmak,وَلا يْهِمَّك,don't worry; never mind,phrase,5
+300,waSel,وَصِل,receipt,,5
+300,wi2ef,وِقِف,to stop; to stand,verb,5
+300,ya3ni,يَعْنِي,I mean; that is,,5
+300,zaa2er,زَائِر,visitor,,5
+300,zawaaj,زَوَاج,marriage,,5
+300,zeet,زِيت,oil,,5
+357,3aadatan,عَادَةً,usually; normally,,4
+357,3aash,عَاش,to live; be alive,verb,4
+357,3aashar,عَاشَر,to associate with,verb,4
+357,3alaame,عَلَامِة,mark; grade (at school); sign,,4
+357,3amaara,عَمَارَة,building,,4
+357,3arabi,عَرَبِي,Arab (m); Arabic,adj,4
+357,3umor,عُمُر,age; life,,4
+357,7all,حَلّ,solution,,4
+357,7amal,حَمَل,to carry,verb,4
+357,7araara,حَرَارَة,heat; fever,,4
+357,7uzzeere,حُزِّيرِة,riddle; riddles,,4
+357,ab3at,أَبْعَت,that I send,,4
+357,abu,أَبُو,father-of,,4
+357,ajar,أَجَر,rent,noun,4
+357,akal,أَكَل,to eat; he ate,verb,4
+357,aktar,أَكْتَر,more,adj,4
+357,aw,أَو,or,particle,4
+357,az3ar,أَزْعَر,lout; yob; hooligan,,4
+357,bil-kaad,بِالْكَاد,scarcely; barely; hardly,,4
+357,daar,دَار,home; family house,,4
+357,da2ee2a,دَقِيقَة,minute,,4
+357,Darab,ضَرَب,to hit; to strike; to beat,verb,4
+357,Daroori,ضَرُورِي,necessary; vital,adj,4
+357,dawle,دَوْلِة,state; country,,4
+357,dowr,دَوْر,turn; part; role,,4
+357,fawDa,فَوْضى,chaos; disorder; anarchy,,4
+357,furSa,فُرْصَة,opportunity; chance,,4
+357,hayy,هَيّ,here is; here's; this is,particle,4
+357,hayyen,هَيِّن,easy (m),adj,4
+357,hiyye,هِيِّه,she; it (f),pronoun,4
+357,ikhtalaf,اخْتَلَف,to disagree,verb,4
+357,injara7,انْجَرَح,to get wounded; get injured,verb,4
+357,inshalla,إِنْشَالله,god willing; hopefully,phrase,4
+357,intaZar,انْتَظَر,to wait,verb,4
+357,irtaa7,ارْتاح,to rest,verb,4
+357,is-sabt,السَّبْت,Saturday,noun,4
+357,ishtaghal,اشْتَغَل,to work; to operate,verb,4
+357,ittafa2,اتَّفَق,to agree,verb,4
+357,jaaroor,جارُور,drawer; drawers,,4
+357,jahed,جَهِد,effort,,4
+357,jidd,جِدّ,grandfather,noun,4
+357,juzdaan,جُزْدان,purse,,4
+357,kammal,كَمَّل,to complete; continue,verb,4
+357,keelo,كِيلو,kilo,noun,4
+357,kees,كِيس,bag; sack,noun,4
+357,khabaz,خَبَز,to bake (bread),verb,4
+357,khalaS,خَلَص,enough; that's it; done,particle,4
+357,khashab,خَشَب,wood (material),,4
+357,khaTar,خَطَر,danger,,4
+357,khiser,خِسِر,to lose,verb,4
+357,kiber,كِبِر,to grow; grow up,verb,4
+357,ma fee-sh,ما فِيش,there isn't any,,4
+357,maa fee,ما فِي,there is no,,4
+357,miskeen,مِسْكِين,poor; wretched,adj,4
+357,mu7aaDara,مُحاضَرَة,lecture; talk,noun,4
+357,musaaba2a,مُسابَقَة,competition; quiz,,4
+357,mushwaar,مُشْوار,excursion; walk,,4
+357,mustanad,مُسْتَنَد,document,,4
+357,naadi,نادِي,club,,4
+357,naashef,ناشِف,dry,adj,4
+357,najaa7,نَجاح,success,,4
+357,nasheeT,نَشِيط,active; energetic,adj,4
+357,nuSS,نُصّ,half,noun,4
+357,2anneene,قَنِّينِة,bottle,,4
+357,2aTa3,قَطَع,to cut; to cross,verb,4
+357,2yaas,قْياس,size; measurement; dimensions,,4
+357,saakneen,سَاكْنِين,they live; living (plural),,4
+357,saba2,سَبَق,to precede; overtake,verb,4
+357,sakat,سَكَت,to keep quiet; fall silent,,4
+357,shams,شَمْس,sun,,4
+357,sheekel,شِيكِل,shekel,noun,4
+357,stafaad,سْتَفَاد,to find useful; to make good use of,verb,4
+357,sta2jar,سْتَأْجَر,to rent; hire,verb,4
+357,stanna,سْتَنَّى,to wait,verb,4
+357,Sufra,سُفْرَة,dining table,,4
+357,swaa2a,سْوَاقَة,driving,,4
+357,tjawwaz,تْجَوَّز,to get married,verb,4
+357,tneen,تْنِين,two,num,4
+357,treen,تْرِين,train,,4
+357,wa7el,وَحِل,mud,,4
+437,3a-l-2aleele,عَ الْقَلِيلِة,at least,,3
+437,3aali,عَالِي,high; tall; loud,adj,3
+437,3asheere,عَشِيرِة,clan; tribe,,3
+437,3ishreen,عِشْرِين,twenty,num,3
+437,7abel,حَبِل,rope,,3
+437,7adeed,حَدِيد,iron,,3
+437,7al2a,حَلْقَة,ring; episode,,3
+437,7ammal,حَمَّل,to load,verb,3
+437,7azzar,حَزَّر,to ask a riddle,verb,3
+437,7izer,حِزِر,to guess,verb,3
+437,a3lan,أَعْلَن,to announce; declare,verb,3
+437,aadami,آدَمِي,decent; pleasant; polite,adj,3
+437,ab3ad,أَبْعَد,to move away; to move (something) away,verb,3
+437,adfa3,أَدْفَع,that I pay,,3
+437,aDrab,أَضْرَب,to strike; go on strike,verb,3
+437,aghraaD,أَغْرَاض,belongings; things; stuff,noun,3
+437,ahwan,أَهْوَن,easier; handier,adj,3
+437,ajnabiyye,أَجْنَبِيِّة,foreigner (f),,3
+437,akhbaar,أَخْبَار,news; the news,noun,3
+437,al-aan,الآن,now,,3
+437,arba3a,أَرْبَعَة,four,num,3
+437,arDa,أَرْضَى,to please; satisfy,verb,3
+437,aTyab,أَطْيَب,tastier,adj,3
+437,ayya waa7ad,أَيّ وَاحَد,which one,,3
+437,baa2i,بَاقِي,rest; remaining; remainder,,3
+437,bi2i,بِقِي,to stay; remain,verb,3
+437,blokk,بْلوكّ,block; brick (for building),,3
+437,Da7iyye,ضَحِيِّة,victim,,3
+437,daar baalo,دَار بَالُو,to pay attention; notice,verb,3
+437,dahas,دَهَس,to run over; run down,verb,3
+437,dakhal,دَخَل,he went in; entered,,3
+437,dakhkhan,دَخَّن,to smoke,verb,3
+437,daleel,دَلِيل,guide; proof; sign,,3
+437,da22,دَقّ,to knock; to ring,verb,3
+437,enDeef,نْضِيف,clean,adj,3
+437,et2eel,اتْقِيل,heavy,adj,3
+437,fa7aS,فَحَص,to examine,verb,3
+437,fa7S,فَحْص,examination,,3
+437,faaDi,فاضِي,empty; vacant; free,adj,3
+437,fi3lan,فِعْلاً,actually; really,,3
+437,fiker,فِكِر,thought; opinion,,3
+437,fusto2,فُسْتُق,peanuts,,3
+437,gheem,غِيم,cloud; clouds,noun,3
+437,ghili,غِلِي,to go up in price; become more expensive,verb,3
+437,hiwaaye,هِوايَة,hobby,,3
+437,ikhtaar,اخْتار,to choose,verb,3
+437,il-3eeshe,الْعِيشِة,lifestyle; way of life,,3
+437,il-7a22 3ala,الْحَقّ عَلى,to be at fault; to be to blame,,3
+437,il-arba3a,الْأَرْبَعَة,Wednesday,noun,3
+437,il-khamees,الْخَمِيس,Thursday,noun,3
+437,il-lidd,اللِّدّ,Lod; Lydda,,3
+437,influenza,إِنْفْلْوِنْزا,influenza,,3
+437,intaha,انْتَهى,to finish; end,verb,3
+437,intahaz,انْتَهَز,to seize (a chance); to seize (an opportunity),verb,3
+437,intala,انْتَلى,to fill up,verb,3
+437,irtaa7 baalo,ارْتاح بالُه,to be reassured,verb,3
+437,ishaara,إِشارَة,signal; traffic light,noun,3
+437,ishtara,اشْتَرى,to buy,verb,3
+437,jaa2ize,جائْزَة,prize,,3
+437,jarraar,جَرّار,shutter (of a shop),,3
+437,jnoon,جْنُون,madness; insanity,,3
+437,kettow,كِتّو,cake,,3
+437,khaal,خال,uncle (mother's side); uncle (mother's brother),,3
+437,khafeef,خَفِيف,light (in weight),adj,3
+437,khamse,خَمْسَة,five,num,3
+437,khaTeer,خَطِير,dangerous,adj,3
+437,khidme,خِدْمِة,service,,3
+437,kibreet,كِبْرِيت,matches,,3
+437,kubbaaye,كُبّايِة,glass,,3
+437,la-hown,لَهَوْن,(to) here,,3
+437,lahje,لَهْجِة,dialect; tone (of voice),,3
+437,la2a,لَقَى,to find,verb,3
+437,li7e2,لِحِق,to catch up; to catch,verb,3
+437,ma-7adaa-sh,ما حَداش,nobody at all,,3
+437,ma3na,مَعْنَى,meaning; significance,,3
+437,madeene,مَدِينِة,city,noun,3
+437,masra7,مَسْرَح,theater,,3
+437,mawjood,مَوْجُود,present; available,adj,3
+437,mitjawwez,مِتْجَوِّز,married (m),adj,3
+437,mudee3,مُذِيع,"announcer; newsreader (radio, TV)",,3
+437,mufeed,مُفِيد,useful; instructive,adj,3
+437,muhemm,مُهِمّ,important,adj,3
+437,muhle,مُهْلِة,respite; (period of) time,,3
+437,mulk,مُلْك,property; possessions,,3
+437,mumarriDa,مُمَرِّضَة,nurse,noun,3
+437,mu2aabale,مُقابَلِة,interview,,3
+437,mushkile,مُشْكِلِة,problem; issue,noun,3
+437,na22a,نَقَّى,to choose (between),verb,3
+437,nashar,نَشَر,to hang out (laundry); to publish,verb,3
+437,nukte,نُكْتِة,joke; funny story,,3
+437,2ala2,قَلَق,anxiety,,3
+437,qarar,قَرَر,decision,,3
+437,2areeb,قَرِيب,relative; relation,,3
+437,2uSSa,قُصَّة,story,,3
+437,raa3a,راعَى,to consider; treat with consideration,verb,3
+437,rafa3,رَفَع,to lift; raise; to turn up,verb,3
+437,raSeef,رَصِيف,pavement; sidewalk; platform,,3
+437,ra2y,رَأْي,opinion,,3
+437,rkheeS,رْخِيص,cheap,adj,3
+437,roo7,رُوح,go (imperative),verb,3
+437,Saadaf,صَادَف,to run into; come across,verb,3
+437,saakne,سَاكْنِة,lives (f); living (in a place),,3
+437,Sabb,صَبّ,to pour,verb,3
+437,sakraan,سَكْرَان,drunk; intoxicated,adj,3
+437,samma,سَمَّى,to name; call (by name),verb,3
+437,Saraa7a,صَرَاحَة,frankness; plain speaking,,3
+437,Seef,صيف,summer,noun,3
+437,sha3b,شَعْب,(a) people,,3
+437,shaay,شَاي,tea,noun,3
+437,shadd 3ala,شَدّ عَلَى,to get tough with; be strict with,verb,3
+437,shattat,شَتَّت,to rain,verb,3
+437,sitte,سِتِّة,six,num,3
+437,siyaase,سِيَاسِة,policy; politics,,3
+437,slook,سْلُوك,behavior,,3
+437,sta3mal,سْتَعْمَل,to use; make use of,verb,3
+437,su2aal,سُؤَال,question,,3
+437,sukkar,سُكَّر,sugar,noun,3
+437,tadkheen,تَدْخِين,smoking,,3
+437,talaate,تَلَاتِة,three,num,3
+437,tamaanye,تَمَانْيِة,eight,num,3
+437,trakk,تْرَكّ,lorry; truck,,3
+437,tsalla,تْسَلَّى,to have fun; enjoy oneself,verb,3
+437,wadda,وَدَّى,to bring; to take (somewhere),verb,3
+437,waja3,وَجَع,pain,,3
+437,wa22a3,وَقَّع,to sign,verb,3
+437,waZeefe,وَظِيفِة,post; job; homework,,3
+437,ya-reet,يَارِيت,if only!,,3
+437,yameen,يَمِين,right (direction),noun,3
+437,zee7,زِيح,move!,,3
+566,3aade,عَادِة,custom; habit,,2
+566,3aamel,عَامِل,cause; factor,,2
+566,3ajan,عَجَن,to knead (dough),verb,2
+566,3ajeeb,عَجِيب,wonderful; amazing,adj,2
+566,3ajjal,عَجَّل,to hurry,verb,2
+566,3aks,عَكْس,opposite; contrary,,2
+566,3a2el,عَقِل,mind; sense; intelligence,,2
+566,3arabiyye,عَرَبِيِّة,Arab (f),,2
+566,3arees,عَرِيس,bridegroom; groom,noun,2
+566,3aroos,عَرُوس,bride,noun,2
+566,3azza,عَزَّى,to comfort; to offer condolences,verb,2
+566,3een,عِين,eye; spring (water source),,2
+566,7aaDar,حَاضَر,to lecture; deliver a lecture,verb,2
+566,7aaDer,حَاضِر,will do!; right away,particle,2
+566,7aale,حَالِة,case,,2
+566,7abas,حَبَس,to imprison,verb,2
+566,7abb,حَبّ,to love; to like,verb,2
+566,7abbe,حَبِّة,grain; pill; single unit,,2
+566,7alaawe,حَلَاوِة,halva,noun,2
+566,7aleeb,حَلِيب,milk,noun,2
+566,7all,حَلّ,to release; to solve,verb,2
+566,7ammaS,حَمَّص,"to roast (coffee, nuts)",verb,2
+566,7araami,حَرَامِي,thief,,2
+566,7aSal 3ala,حَصَل عَلَى,to obtain; get,verb,2
+566,7ukoome,حُكُومِة,government,noun,2
+566,a3fa,أَعْفَى,to exempt,verb,2
+566,a7san-ma,أَحْسَن مَا,so that (someone) won't,,2
+566,aasif,آسِف,sorry,adj,2
+566,ab,أَب,father,,2
+566,abTal,أَبْطَل,to cancel; to neutralize; disarm,verb,2
+566,aghla,أَغْلَى,more expensive,adj,2
+566,ahla u-sahla,أَهْلًا وْسَهْلًا,welcome,,2
+566,ahmal,أَهْمَل,to neglect,verb,2
+566,ajjar,أَجَّر,to let; rent out,verb,2
+566,akhad-eb-khaaTro,أَخَد بْخَاطْرُو,to offer condolences,verb,2
+566,akhDar,أَخْضَر,green,adj,2
+566,amhal,أَمْهَل,to give (someone) time; to grant a respite,verb,2
+566,amna3,أَمْنَع,that I prevent,,2
+566,anha,أَنْهَى,to end; finish,verb,2
+566,a2wa,أَقْوَى,stronger,adj,2
+566,ba3at,بَعَت,he sent,,2
+566,b3eed,بْعِيد,far; distant,adj,2
+566,baal,بَال,mind,,2
+566,baared,بَارِد,cold,adj,2
+566,baddaale,بَدَّالِة,telephone exchange,,2
+566,baTaaTa,بَطَاطَا,potato,noun,2
+566,baTTaal,بَطَّال,insignificant; worthless,adj,2
+566,beeD,بِيض,eggs,noun,2
+566,bidaaye,بِدَايِة,beginning; start,,2
+566,bidi,بِدِي,to begin,verb,2
+566,bijooz,بِجُوز,perhaps; possibly,,2
+566,biki,بِكِي,to cry,verb,2
+566,da3am,دَعَم,to support,verb,2
+566,daar,دَار,to turn; to direct (towards),verb,2
+566,Darar,ضَرَر,damage; harm,,2
+566,daras,دَرَس,to study,verb,2
+566,dawwar 3ala,دَوَّر عَلى,to look for,verb,2
+566,drooz,دْرُوز,Druze (pl),,2
+566,durzi,دُرْزِي,Druze,,2
+566,etfaaham,اتْفاهَم,to understand one another,verb,2
+566,faDDal,فَضَّل,to prefer,verb,2
+566,faj2a,فَجْأَة,suddenly,adv,2
+566,farja,فَرْجا,to show,verb,2
+566,fashal,فَشَل,failure,,2
+566,feen,فِين,where?,,2
+566,fishel,فِشِل,to fail,verb,2
+566,fiTen,فِطِن,to remember,verb,2
+566,fow2,فَوْق,above,,2
+566,fustaan,فُسْتان,dress,noun,2
+566,ghada,غَدا,"midday meal; lunch; midday meal (lunch, dinner)",,2
+566,ghallab,غَلَّب,to bother; be a nuisance,verb,2
+566,gharbi,غَرْبِي,western; westerly,adj,2
+566,ghasal,غَسَل,to wash; do laundry,verb,2
+566,ghaTTa,غَطّى,to cover,verb,2
+566,hadda,هَدّا,to calm down,verb,2
+566,hawwen,هَوِّن,go easy; take it easy,verb,2
+566,hidi,هِدِي,to calm down,verb,2
+566,humme,هُمِّه,they,pronoun,2
+566,i-moot,يْمُوت,that he die,,2
+566,i7taaj,احْتاج,to need,verb,2
+566,ibtasam,ابْتَسَم,to smile,verb,2
+566,idaa3a,إِذاعَة,radio; broadcast,noun,2
+566,ihtamm,اهْتَمّ,to be interested in; to consider,verb,2
+566,il-,الـ,the,,2
+566,il-7add,الْحَدّ,Sunday,noun,2
+566,ila,إِلى,to; towards,prep,2
+566,indahas,انْدَهَس,to get run over,verb,2
+566,in2alab,انْقَلَب,to overturn; turn over,verb,2
+566,intasa,انْتَسى,to be forgotten; get forgotten,verb,2
+566,intu,إِنْتُو,you (pl),pronoun,2
+566,iqtiraa7,اقْتِراح,suggestion; proposal,,2
+566,issa,إِسّا,now,particle,2
+566,it-talaata,التَّلَاتَة,Tuesday,noun,2
+566,il-iTfaa2iyye,الإِطْفائِيّة,the fire brigade; the fire service,noun,2
+566,izen,إِذِن,permission,,2
+566,jamaa3a,جَماعَة,"group; gang (of friends); ""guys""",,2
+566,jara7,جَرَح,to wound; injure,verb,2
+566,jaras,جَرَس,bell,,2
+566,jarr,جَرّ,to drag; pull,verb,2
+566,joo3aan,جُوعَان,hungry,adj,2
+566,jowz,جَوْز,husband,,2
+566,jumle,جُمْلِة,sentence (grammatical),,2
+566,kaan 3indi,كان عِنْدِي,I had,,2
+566,kaan fee 3indi,كان فِي عِنْدِي,I used to have,,2
+566,kahraba,كَهْرَبا,electricity,noun,2
+566,katab,كَتَب,to write; he wrote,verb,2
+566,kazzaab,كَذّاب,liar,,2
+566,khawwaf,خَوَّف,to frighten,verb,2
+566,khowf,خَوْف,fear,,2
+566,kunt biddi,كُنْت بِدِّي,I wanted,,2
+566,m3allme,مْعَلّْمِة,teacher (f),,2
+566,ma 3ada,ما عَدا,except; apart from; aside from,,2
+566,ma3loomaat,مَعْلُومات,information,,2
+566,ma32ool,مَعْقُول,reasonable; sensible; acceptable,adj,2
+566,mana3,مَنَع,he prevented; forbade,,2
+566,mara2,مَرَق,he passed by,,2
+566,martooni,مَرْتُونِي,Maronite,,2
+566,maSri,مَصْرِي,Egyptian,adj,2
+566,maTaar,مَطار,airport,noun,2
+566,maza7,مَزَح,to joke,verb,2
+566,mist3edd,مِسْتْعِدّ,ready; prepared (to),adj,2
+566,mista3jel,مِسْتَعْجِل,hurrying; in a hurry,adj,2
+566,mlabbase,مْلَبَّسِة,sweets; candy,,2
+566,moot,مُوت,die!,,2
+566,mudde,مُدِّة,period of time; while,noun,2
+566,mumken,مُمْكِن,possible; can I?; maybe,adv,2
+566,mush laazem,مِش لازِم,don't have to; no need to,,2
+566,musta2eem,مُسْتَقِيم,honest; upright,adj,2
+566,mustashfa,مُسْتَشْفَى,hospital,noun,2
+566,na3am,نَعَم,yes (polite),,2
+566,nahr,نَهْر,river,noun,2
+566,na2al,نَقَل,to move; carry; convey,verb,2
+566,2aam,قَام,to remove; take off,verb,2
+566,2ala3,قَلَع,to remove; take out; extract,verb,2
+566,2aleel,قَلِيل,little (amount); few,adj,2
+566,2aSeer,قَصِير,short,adj,2
+566,qiTaa3,قِطاع,sector; strip,,2
+566,raabe3,رابِع,fourth,adj,2
+566,raahbe,راهْبِة,nun,,2
+566,raaheb,راهِب,monk,,2
+566,raas,رَاس,head,,2
+566,rabba,رَبَّى,to raise; bring up,verb,2
+566,rakan,رَكَن,to rely (on someone),verb,2
+566,ribi,رِبِي,to grow up; be brought up,verb,2
+566,riDi,رِضِي,to agree; to be pleased; be satisfied,verb,2
+566,risaale,رِسالِة,letter; message,noun,2
+566,sa7ab,سَحَب,to pull,verb,2
+566,saa2,سَاق,to drive,verb,2
+566,Saara7,صَارَح,to speak frankly to,verb,2
+566,sabab,سَبَب,reason,noun,2
+566,Saber,صَبِر,patience,noun,2
+566,Saff,صَفّ,classroom,,2
+566,sahel,سَهْل,easy; simple,adj,2
+566,salla,سَلَّى,to entertain; amuse,verb,2
+566,Salla7,صَلَّح,to repair; fix; mend,verb,2
+566,Saree7,صَرِيح,frank; sincere,adj,2
+566,sawwa,سَوَّى,to arrange; to do,verb,2
+566,shaamel,شَامِل,comprehensive; complete; general,adj,2
+566,shajara,شَجَرَة,tree,noun,2
+566,shakhS,شَخْص,person; individual,noun,2
+566,sha2fe,شَقْفِة,slice; piece,,2
+566,sharaab,شَرَاب,drink; beverage,noun,2
+566,shay2,شَيء,thing (formal),,2
+566,shibe3,شِبِع,to be satisfied; sated; replete,verb,2
+566,sigaara,سِجَارَة,cigarette,,2
+566,staghnam,سْتَغْنَم,to take advantage of,verb,2
+566,staw3ab,سْتَوْعَب,to take in; absorb; assimilate,verb,2
+566,sta2zan,سْتَأْذَن,to ask permission,verb,2
+566,t3ajjab,تْعَجَّب,to be surprised; be amazed; to marvel at,verb,2
+566,t7adda,تْحَدَّى,to challenge; dare (someone),verb,2
+566,taalit,تَالِت,third,adj,2
+566,tafSeel,تَفْصِيل,detail,,2
+566,takleef,تَكْلِيف,manners; etiquette; formality,,2
+566,tallaaje,تَلَّاجِة,fridge,,2
+566,Ta2s,طَقْس,weather,,2
+566,tfaa2al,تْفَاءَل,to be optimistic,verb,2
+566,tfarraj,تْفَرَّج,to watch; to look at,verb,2
+566,wadda3,وَدَّع,to take one's leave; say goodbye,verb,2
+566,walla,وَاللَّه,really; honestly; I swear,particle,2
+566,wa22af,وَقَّف,to stop; to arrest,verb,2
+566,waTTa,وَطَّى,to lower; to make quieter,verb,2
+566,yadawi,يَدَوِي,manual,adj,2
+566,yoonaani,يُونَانِي,Greek,adj,2
+566,za7me,زَحْمِة,crush; overcrowding,,2
+566,zaaki,زَاكِي,tasty,adj,2
+566,zaki,زَكِي,clever; intelligent,adj,2
+566,zara3,زَرَع,he sowed,,2
+566,zbaale,زْبالِة,rubbish; garbage,noun,2
+566,zow2,زَوْق,taste; good taste,noun,2
+755,3aasher,عَاشِر,tenth,adj,1
+755,3adam,عَدَم,lack of; un-,,1
+755,3aDu,عَضُو,limb; member,,1
+755,3adwa,عَدْوى,infection,noun,1
+755,3aDwe,عَضْوِة,member,,1
+755,3afwan,عَفْوًا,you're welcome; excuse me; pardon,particle,1
+755,3alla,عَلَّى,to raise; to make louder,verb,1
+755,3ammar,عَمَّر,to construct; to build,verb,1
+755,3amood,عَمُود,pillar; pole; column,,1
+755,3aTshaan,عَطْشَان,thirsty,adj,1
+755,3umri,عُمْرِي,my age; my life,,1
+755,3u2baal,عُقْبال,may it be your turn next; same to you (good wishes),phrase,1
+755,7able,حَبْلِة,(length of) rope,,1
+755,7afle,حَفْلِة,party; celebration,noun,1
+755,7alla,حَلَّى,to sweeten,verb,1
+755,7aSad,حَصَد,to harvest; reap,verb,1
+755,7atta,حَتَّى,so that,,1
+755,7iSel 3ala,حِصِل عَلَى,to obtain; get,verb,1
+755,7orr,حُرّ,free (at liberty),adj,1
+755,7orriyye,حُرِّيِّة,freedom,,1
+755,7zeeraan,حْزيران,June,noun,1
+755,a3da,أَعْدَى,to infect,verb,1
+755,aab,آب,August,noun,1
+755,aaman,آمَن,to believe,verb,1
+755,aazaar,آذار,March,noun,1
+755,abra2,أَبْرَق,to flash with lightning,verb,1
+755,adaa3,أَذَاع,to broadcast,verb,1
+755,adda ila,أَدَّى إِلَى,to cause; lead to,verb,1
+755,ajnabi,أَجْنَبِي,foreigner (m),,1
+755,ajra,أَجْرَى,to hold; conduct,verb,1
+755,akh,أَخ,brother,,1
+755,akhad 3ala khaaTro,أَخَد عَلَى خَاطْرُو,to take offense; to take to heart,verb,1
+755,alf,أَلْف,thousand,num,1
+755,aS3ab,أَصْعَب,harder; more difficult,adj,1
+755,aSfar,أَصْفَر,yellow,adj,1
+755,ash2ar,أَشْقَر,blond; fair,adj,1
+755,ashrak,أَشْرَك,to have (someone) share,verb,1
+755,ashshar,أَشَّر,to signal; sign,verb,1
+755,askar,أَسْكَر,to intoxicate; make drunk,verb,1
+755,aSla7,أَصْلَح,to make peace; to make peace (between people),verb,1
+755,asmar,أَسْمَر,swarthy; dark brown,adj,1
+755,atlaj,أَتْلَج,to snow,verb,1
+755,ayyaar,أيّار,May,noun,1
+755,ayyad,أَيَّد,to support,verb,1
+755,baan,بَان,to appear; to show; to seem,verb,1
+755,bana,بَنَى,to build,verb,1
+755,banafsaji,بَنَفْسَجي,purple,adj,1
+755,barraade,بَرَّادِة,fridge,,1
+755,baTaale,بَطَالِة,unemployment,,1
+755,baTen,بَطُن,stomach; belly,noun,1
+755,bil-marra,بِالْمَرَّة,completely; at all,,1
+755,bree2,بْرِيق,jug; pitcher,,1
+755,burtu2aani,بُرْتُقاني,orange,adj,1
+755,daab,دَاب,to melt; thaw,verb,1
+755,daan,دان,ear,noun,1
+755,Dabb,ضَبّ,to collect; to pack,verb,1
+755,Daffe,ضَفِّة,bank (of a river),,1
+755,daghdagh,دَغْدَغ,to tickle,verb,1
+755,Daher,ضَهِر,back,noun,1
+755,dall 3ala,دَلّ عَلى,to indicate; show,verb,1
+755,da2en,دَقَن,chin; beard,,1
+755,daraj,دَرَج,steps; stairs; degrees,,1
+755,daraje,دَرَجِة,step; stair; degree,,1
+755,Dareebe,ضَرِيبِة,tax,noun,1
+755,dawwar,دَوَّر,to search; to turn,verb,1
+755,dowra,دَوْرَة,course; turn,,1
+755,dukhkhaan,دُخّان,smoke,noun,1
+755,ee,إِي,yes,particle,1
+755,eed,إِيد,hand; arm,noun,1
+755,et2aatal,اتْقاتَل,to hit one another; to fight,verb,1
+755,eylool,أيْلول,September,noun,1
+755,fa33aal,فَعّال,effective; active (does a lot),adj,1
+755,fa33aaliyye,فَعّالِيَّة,activity,,1
+755,faar,فار,mouse,,1
+755,faDel,فَضِل,kindness; favor,,1
+755,faraD,فَرَض,to assume; suppose,verb,1
+755,faSSal,فَصَّل,to detail; to cut (cloth),verb,1
+755,faTam,فَطَم,to wean,verb,1
+755,fawaakeh,فَواكِه,fruit,noun,1
+755,fee 3indi,فِي عِنْدِي,I've got; I have,,1
+755,filfel,فِلْفِل,pepper,noun,1
+755,film,فِلِم,film; movie,noun,1
+755,fire7,فِرِح,to be glad; to be happy; to rejoice,verb,1
+755,foot,فُوت,come in (imperative); enter,verb,1
+755,ghaar,غار,to be jealous of,verb,1
+755,ghareeb,غَرِيب,strange; odd; foreign,adj,1
+755,ghaSab,غَصَب,to force,verb,1
+755,ghayyar,غَيَّر,to change,verb,1
+755,gheer,غِير,other; else; another,adj,1
+755,haadi,هادِي,calm; quiet,adj,1
+755,haamel,هامِل,badly behaved; ill mannered; neglected,adj,1
+755,hadaak,هَداك,that (over there),pronoun,1
+755,hawa,هَوا,wind; air,noun,1
+755,hayyne,هَيّْنِة,easy (f),adj,1
+755,hazze,هَزَّة,shock; jolt,,1
+755,hwaay,هْواي,blow; hit,,1
+755,ifTaam,إِفْطام,weaning; detox,,1
+755,iftakar,افْتَكَر,to think,verb,1
+755,ikhtalaf 3an,اخْتَلَف عَن,to be different from,verb,1
+755,il-yoonaan,الْيُونان,Greece,,1
+755,ilta2a,الْتَقى,to meet; get together,verb,1
+755,in7ara2,انْحَرَق,to burn; to catch fire,verb,1
+755,iSba3,إِصْبَع,finger,noun,1
+755,ishtaa2,اشْتاق,to miss; long for,verb,1
+755,it-tneen,التْنِين,Monday,noun,1
+755,iTfaa2i,إِطْفائِي,firefighter,,1
+755,jaaj,جاج,chicken,noun,1
+755,jaame3,جامِع,mosque,noun,1
+755,jibne,جِبْنة,cheese,noun,1
+755,jiha,جِهَة,side,,1
+755,joo3,جُوع,hunger,noun,1
+755,jum3a,جُمْعَة,week,,1
+755,jurtoome,جُرْثُومِة,germ; microbe,,1
+755,kaan biddo,كان بِدُّه,he wanted,,1
+755,kaanoon l-awwal,كانون الأوّل,December,noun,1
+755,kaanoon t-taani,كانون التّاني,January,noun,1
+755,kamash,كَمَش,to take a handful,verb,1
+755,kameera,كامِيرا,camera,noun,1
+755,kamshe,كَمْشِة,handful,noun,1
+755,kaneese,كَنِيسَة,church,noun,1
+755,kasar,كَسَر,to break,verb,1
+755,kashaafe,كَشّافَة,scouting; reconnaissance,,1
+755,kashshaaf,كَشّاف,scout; member of the Scout Association,,1
+755,khaalaT,خالَط,to mingle with; mix with,verb,1
+755,khaames,خامِس,fifth,adj,1
+755,khaayef,خايِف,afraid; scared,adj,1
+755,khayyaT,خَيَّط,to sew,verb,1
+755,kheebet amal,خِيبِة أَمَل,disappointment,,1
+755,kheeT,خِيط,thread; cord; string,,1
+755,khilaal,خِلال,during; within,,1
+755,khsaara,خْسارَة,loss,,1
+755,khuDarji,خُضَرْجِي,greengrocer; vegetable seller,,1
+755,knees,كْنِيس,synagogue,,1
+755,laakin,لاكِن,but,particle,1
+755,labba,لَبَّى,to grant (a request); to accede to,verb,1
+755,lakhbaT,لَخْبَط,to mess up; to mix up,verb,1
+755,laTeef,لَطِيف,kind; nice; pleasant,adj,1
+755,libes,لِبِس,to wear; he wore,verb,1
+755,m3allmeen,مْعَلّْمِين,teachers,,1
+755,maal,مَال,property; money,,1
+755,mabsooT min,مَبْسُوط مِن,pleased with,,1
+755,majaal,مَجال,field; room; scope,,1
+755,majalle,مَجَلِّة,magazine; periodical,,1
+755,majboor,مَجْبُور,forced; obliged,adj,1
+755,makhSooS,مَخْصُوص,special; especially,adj,1
+755,maktab,مَكْتَب,office,noun,1
+755,mamnoo3,مَمْنُوع,forbidden; prohibited; not allowed,adj,1
+755,manakheer,مَناخير,nose,noun,1
+755,manTi2a,مَنْطِقَة,area; region; district,noun,1
+755,masee7i,مَسِيحِي,Christian,noun,1
+755,mawlood,مَوْلُود,born; newborn,adj,1
+755,mawwal,مَوَّل,to fund,verb,1
+755,mile7,مِلِح,salt,noun,1
+755,misek,مِسِك,to hold; catch; grab,verb,1
+755,mishi,مِشي,to walk; to go,verb,1
+755,mit2akhkhir,مِتْأَخِّر,late,adj,1
+755,mitjawze,مِتْجَوّْزِة,married (f),adj,1
+755,miyye,مِيِّة,hundred,num,1
+755,mowz,مَوْز,bananas,noun,1
+755,mumtaaz,مُمْتاز,excellent,adj,1
+755,mushaahed,مُشاهِد,viewer (TV),,1
+755,mushaahideen,مُشاهِدِين,viewers,,1
+755,musta2bal,مُسْتَقْبَل,future,,1
+755,mustawa,مُسْتَوَى,level; standard,noun,1
+755,mislem,مِسْلِم,Muslim,noun,1
+755,muwaZZaf,مُوَظَّف,official; employee; clerk,noun,1
+755,mwa77el,مْوَحِّل,muddy,adj,1
+755,nafa3,نَفَع,to be useful; to benefit,verb,1
+755,naZra,نَظْرَة,glance; view; attitude,,1
+755,nazzal,نَزَّل,to bring down; lower,verb,1
+755,neesaan,نيسان,April,noun,1
+755,nijme,نِجْمِة,star,,1
+755,nisi,نِسِي,to forget,verb,1
+755,now3,نَوْع,type; kind,,1
+755,nu2Ta,نُقْطَة,point; dot,,1
+755,nuskha,نُسْخَة,copy,noun,1
+755,2aaSaS,قاصَص,to punish,verb,1
+755,2aasi,قاسِي,tough; harsh,adj,1
+755,2addam,قَدَّم,to offer; to present; to submit,verb,1
+755,2alab,قَلَب,to overturn; turn over,verb,1
+755,2alb,قَلْب,heart,noun,1
+755,2amees,قَمِيص,shirt,noun,1
+755,2aSaaS,قَصاص,punishment,,1
+755,2aSad,قَصَد,to intend; mean,verb,1
+755,2atal,قَتَل,he killed,,1
+755,2atle,قَتْلِة,beating; thrashing,,1
+755,2maash,قْماش,fabric; cloth,,1
+755,radd,رَدّ,to reply; respond,verb,1
+755,rakan 3ala,رَكَن عَلَى,to rely (on),verb,1
+755,ra2abe,رَقَبة,neck,noun,1
+755,ra2em,رَقَم,number; digit,,1
+755,ra22a,رَقَّى,to promote,verb,1
+755,ra2san,رَأْسًا,straight away; directly,,1
+755,rijel,رِجِل,leg; foot,noun,1
+755,rmaadi,رْمادي,grey; gray,adj,1
+755,rubu3,رُبُع,quarter; a fourth,noun,1
+755,ruzz,رُزّ,rice,,1
+755,saa3ad,ساعَد,to help,verb,1
+755,saabe3,سَابِع,seventh,adj,1
+755,saades,سَادِس,sixth,adj,1
+755,sab3a,سَبْعَة,seven,num,1
+755,Sabi,صَبِي,young boy; lad,,1
+755,salafan,سَلَفًا,in advance,,1
+755,Salla,صَلَّى,to pray,verb,1
+755,sama,سَمَا,sky; heaven,noun,1
+755,sama7,سَمَح,to allow; permit,verb,1
+755,samak,سَمَك,fish,noun,1
+755,San3a,صَنْعَة,trade; skill; craft,,1
+755,sawa,سَوَا,together,adv,1
+755,Sayya7,صَيَّح,to shout,verb,1
+755,sha3ar,شَعَر,to feel; sense,verb,1
+755,shaaTra,شَاطْرَة,clever (f); smart (f),adj,1
+755,shakhSi,شَخْصِي,personal; individual,adj,1
+755,shakwa,شَكْوى,complaint,noun,1
+755,shamm,شَمّ,to smell,verb,1
+755,sharshaf,شَرْشَف,sheet; tablecloth,,1
+755,shbaaT,شْباط,February,noun,1
+755,shoob,شوب,hot (weather); heat,noun,1
+755,shooraba,شُورَبَة,soup,noun,1
+755,siher,سِهِر,to stay up late; to spend the evening,verb,1
+755,siker,سِكِر,to get drunk,verb,1
+755,sinn,سِنّ,tooth,,1
+755,Soora,صُورَة,photo; picture; image,noun,1
+755,staghall,سْتَغَلّ,to exploit; take advantage of,verb,1
+755,starja3,سْتَرْجَع,to reclaim; ask for the return of,verb,1
+755,staslam,سْتَسْلَم,to submit; surrender; to give up,verb,1
+755,Su3oobe,صُعُوبِة,difficulty,,1
+755,sukhon,سُخُن,hot; warm,adj,1
+755,Syaa7,صْيَاح,shouting; shouts,,1
+755,t3ashsha,تْعَشَّى,to have dinner,verb,1
+755,Ta3ma,طَعْما,to feed,verb,1
+755,ta3ziye,تَعْزِيِة,comfort; consolation; condolences,,1
+755,taase3,تَاسِع,ninth,adj,1
+755,Tabakh,طَبَخ,to cook,verb,1
+755,tammooz,تَمّوز,July,noun,1
+755,Taraf,طَرَف,end (extremity); side (in a dispute),,1
+755,tarjam,تَرْجَم,to translate,verb,1
+755,tawfee2,تَوْفِيق,success,,1
+755,taw2eef,تَوْقِيف,arrest,noun,1
+755,tfaaham,تْفَاهَم,to understand,verb,1
+755,taamen,تَامِن,eighth,adj,1
+755,talj,تَلْج,snow; ice,noun,1
+755,Tifel,طِفِل,baby; child; infant,noun,1
+755,timm,تِمّ,mouth,noun,1
+755,tishreen l-awwal,تِشرين الأوّل,October,noun,1
+755,tishreen t-taani,تِشرين التّاني,November,noun,1
+755,tislaay,تِسْلَاي,entertainment; amusement,,1
+755,tkharraj,تْخَرَّج,to finish (school); graduate,verb,1
+755,tra22a,تْرَقَّى,to get promoted,verb,1
+755,trayya7,تْرَيَّح,to rest; to sit down to rest,verb,1
+755,tuffaa7,تُفّاح,apples,noun,1
+755,twajjah,تْوَجَّه,to turn towards; to address; to apply to,verb,1
+755,twallad,تْوَلَّد,to be born; to develop,verb,1
+755,urubba,أُرُبَّا,Europe,,1
+755,urubbi,أُوْرُبِّي,European,adj,1
+755,waad,وَاد,valley; gully; wadi,,1
+755,waaDe7,وَاضِح,clear; obvious,adj,1
+755,waajah,وَاجَه,to encounter; to face,verb,1
+755,waa2e3,وَاقِع,fact; reality,,1
+755,waa2i3i,وَاقِعِي,realistic; realist,adj,1
+755,waffa2,وَفَّق,to accommodate; to grant success,verb,1
+755,wajjah,وَجَّه,to direct; to aim,verb,1
+755,wallad,وَلَّد,to deliver (a baby); to produce,verb,1
+755,wi2e3,وِقِع,to fall; to fall down,verb,1
+755,wa2et-ma,وَقِتمَا,when,,1
+755,wardi,وَرْدي,pink,adj,1
+755,wasT,وَسْط,middle; circle; milieu (social),,1
+755,wujeh,وُجِه,face,noun,1
+755,wi2aaye,وِقَايِة,prevention,,1
+755,Zann,ظَنّ,to think,verb,1
+755,zawwar,زَوَّر,to forge; fake,verb,1
+755,zibde,زِبْدة,butter,noun,1
+755,zowje,زَوْجِة,wife,noun,1
+755,zyaade,زْيَادِة,increase; extra; excess,,1
