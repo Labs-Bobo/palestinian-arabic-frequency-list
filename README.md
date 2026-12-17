@@ -18,7 +18,7 @@ The data is one file: [`palestinian-arabic-word-frequency.csv`](palestinian-arab
 | Column | What's in it |
 |---|---|
 | `rank` | Position by sentence count. Tied words share a rank, and the next rank skips ahead. |
-| `word` | Dictionary form in Latin letters. `3` is ع, `7` is ح, `2` is a glottal stop, and capital `S`, `D`, `T`, `Z` are the heavy consonants. Case matters. |
+| `word` | Dictionary form in Latin letters. The letter ع is written `3` and ح is written `7`. `2` is a glottal stop, and capital `S`, `D`, `T`, `Z` are the heavy consonants. Case matters. |
 | `arabic` | The same word in Arabic script, with vowel marks. |
 | `meaning` | English meanings, separated by semicolons. |
 | `part_of_speech` | `noun`, `verb`, `adj` and so on. Empty for 430 words. Pronouns are tagged `pronoun`, except one tagged `pron`. |
